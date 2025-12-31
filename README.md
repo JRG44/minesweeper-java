@@ -56,19 +56,6 @@ javac Minesweeper.java
 java Minesweeper
 ```
 
-### Playing Different Difficulty Levels
-
-```bash
-# Beginner: 9x9 board, 10 mines
-java Minesweeper
-
-# Intermediate: 16x16 board, 40 mines
-java Minesweeper intermediate
-
-# Expert: 30x16 board, 99 mines
-java Minesweeper expert
-```
-
 ## 🎯 How to Play
 
 1. **Starting the Game**: The board displays as a 9x9 grid of periods (.), representing unexplored cells
