@@ -1,0 +1,58 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.07);
+  --glass-bg-hover: rgba(255, 255, 255, 0.13);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --glass-border-top: rgba(255, 255, 255, 0.38);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.25);
+  --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --glass-inner-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --radius-sm: 8px;
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  --color-1: #0A84FF;
+  --color-2: #30D158;
+  --color-3: #FF453A;
+  --color-4: #BF5AF2;
+  --color-5: #FF9F0A;
+  --color-6: #64D2FF;
+  --color-7: #FF375F;
+  --color-8: #98989D;
+  --accent-blue: #0A84FF;
+  --accent-gold: #FFD60A;
+  --accent-red: #FF453A;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--font);
+  background: radial-gradient(ellipse at 30% 20%, #0d1b3e 0%, #050510 40%, #0a0015 70%, #000008 100%);
+  min-height: 100vh;
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.10) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid var(--glass-border);
+  border-top-color: var(--glass-border-top);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--glass-shadow), var(--glass-specular), var(--glass-inner-shadow);
+}
